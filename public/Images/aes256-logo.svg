@@ -1,0 +1,62 @@
+
+<svg
+  viewBox="0 0 160 160"
+  width="560"
+  height="560"
+  fill="none"
+  role="img"
+  aria-label="AES-256 triangle over a four by four grid"
+  xmlns="http://www.w3.org/2000/svg"
+>
+
+  <g
+    stroke="#39FF14"
+    stroke-width="1.5"
+    opacity="0.35"
+  >
+    <rect x="16" y="16" width="128" height="128"/>
+    <path d="
+      M48 16 V144
+      M80 16 V144
+      M112 16 V144
+      M16 48 H144
+      M16 80 H144
+      M16 112 H144
+    "/>
+  </g>
+
+  <!-- Neon triangle -->
+  <path
+    d="M80 16 L16 144 H144 Z"
+    stroke="#39FF14"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- AES lettering -->
+  <g
+    fill="#39FF14"
+    font-family="Orbitron, sans-serif"
+    font-size="16"
+    font-weight="700"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >
+    <text x="80" y="35">A</text>
+    <text x="35" y="130">E</text>
+    <text x="125" y="130">S</text>
+  </g>
+
+  <!-- AES-256 identifier -->
+  <text
+    x="80"
+    y="97"
+    fill="#39FF14"
+    font-family="Space Grotesk, sans-serif"
+    font-size="19"
+    font-weight="600"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >256</text>
+</svg>

@@ -55,7 +55,8 @@ main {
 
 
 .red-skull {
-font-size: 1.2em; /* Makes the emoji slightly larger than the text */
+    font-size: 1.2em;
+    /* Makes the emoji slightly larger than the text */
     display: inline-block;
     /* This filter tints the white/gray emoji into a fierce red */
     /* filter: invert(15%) sepia(95%) saturate(7000%) hue-rotate(160deg) brightness(90%) contrast(110%); */
@@ -73,7 +74,6 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
     display: none;
 }
 
-
 #boot-sequencer .fingerprint-container {
     position: relative;
     width: 160px;
@@ -85,7 +85,6 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
     align-items: center;
     justify-content: center;
 }
-
 
 .start {
     display: flex;
@@ -102,6 +101,7 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
 
 .intro-headline {
     position: relative;
+    font-size: clamp(1.35rem, 5vw, 2.5rem);
 }
 
 .intro-headline::after {
@@ -109,10 +109,7 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: repeating-linear-gradient(to bottom,
-            transparent 0,
-            transparent 3px,
-            rgba(0, 255, 0, 0.035) 4px);
+    background: repeating-linear-gradient(to bottom, transparent 0, transparent 3px, rgba(0, 255, 0, 0.035) 4px);
 }
 
 .intro-headline span {
@@ -179,6 +176,22 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
     animation-delay: 1.04s;
 }
 
+.intro-headline span:nth-child(15) {
+    animation-delay: 1.14s;
+}
+
+.intro-headline span:nth-child(16) {
+    animation-delay: 1.24s;
+}
+
+.intro-headline span:nth-child(17) {
+    animation-delay: 1.34s;
+}
+
+.intro-headline span:nth-child(18) {
+    animation-delay: 1.44s;
+}
+
 
 /* ======================================================
                    Fingerprint button
@@ -187,9 +200,7 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
     width: 100px;
     height: 100px;
     filter: drop-shadow(0 0 5px #39FF14);
-    transition:
-        transform 0.2s ease,
-        filter 0.3s ease;
+    transition: transform 0.2s ease, filter 0.3s ease;
     font-family: 'yautja', sans-serif;
     opacity: 0;
     animation: fingerprintReveal 1.5s ease-out 2.2s forwards;
@@ -201,7 +212,6 @@ font-size: 1.2em; /* Makes the emoji slightly larger than the text */
 
 
 .intro-headline {
-    /* filter: drop-shadow(0 0 5px #39FF14); */
     font-family: 'IBM Bold', monospace;
 }
 
@@ -617,66 +627,42 @@ img {
     min-height: 100px;
     padding: 15px;
     box-sizing: border-box;
-
     border: 1px solid transparent;
-
     background:
         /* Scanlines */
-        repeating-linear-gradient(0deg,
-            rgba(255, 255, 255, .012) 0px,
-            rgba(255, 255, 255, .012) 1px,
-            transparent 1px,
-            transparent 3px),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, .012) 0px, rgba(255, 255, 255, .012) 1px, transparent 1px, transparent 3px),
 
         /* Terminal interior */
-        linear-gradient(135deg,
-            #050806 0%,
-            #111812 35%,
-            #080d09 70%,
-            #151e16 100%),
-        conic-gradient(from var(--holo-angle),
-
-            #4aff72 0deg,
-            #b5ffca 30deg,
-            #43e8d0 65deg,
-            #39aaff 100deg,
-
+        linear-gradient(135deg, #050806 0%, #111812 35%, #080d09 70%, #151e16 100%),
+        conic-gradient(from var(--holo-angle), #4aff72 0deg, #b5ffca 30deg, #43e8d0 65deg, #39aaff 100deg,
             /* WARNING ZONE */
             #ff3030 120deg,
             #ff0000 138deg,
             #ffffff 148deg,
             #ff0000 158deg,
             #ff3030 175deg,
-
             #ffcf67 205deg,
             #8cff72 255deg,
             #3fffc4 310deg,
             #4aff72 360deg);
 
-    background-clip:
-        padding-box,
-        padding-box,
-        border-box;
-
+    background-clip: padding-box, padding-box, border-box;
     color: var(--warning);
     font-family: 'IBM Plex Mono', monospace;
     font-size: .8em;
     letter-spacing: .04em;
     line-height: 1.35;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     overflow: hidden;
     z-index: 9999;
-
     box-shadow:
         0 0 0 1px rgba(5, 8, 5, .9),
         0 0 5px rgba(100, 255, 140, .35),
         0 0 15px rgba(80, 200, 180, .18),
         0 0 30px rgba(100, 255, 180, .08),
         inset 0 0 18px rgba(0, 0, 0, .9);
-
     animation: holographicBorder 6s linear infinite;
 }
 
@@ -928,11 +914,11 @@ body.green-theme #theme-overlay {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-background-color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(0, 0, 0, 0.8);
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-background-image:
+    background-image:
         radial-gradient(circle,
             rgba(0, 0, 0, 0) 60%,
             rgba(0, 0, 0, 0.7) 100%),
@@ -1026,8 +1012,7 @@ background-image:
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(rgba(18, 16, 16, 0) 50%,
-            rgba(0, 255, 0, 0.08) 50%);
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 255, 0, 0.08) 50%);
     background-size: 100% 3px;
 
     /*Mask the lines to the shape of border image */
@@ -1069,7 +1054,7 @@ background-image:
     height: 35px;
 }
 
-.lab{
+.lab {
     width: 45px;
     color: grey !important;
     text-decoration: none;
@@ -1179,13 +1164,9 @@ textarea {
 }
 
 
-/* #encrypted_output
-{
-    font-family: 'yautja', monospace;
-} */
 
-
-#decrypter_output, #decrypter_input {
+#decrypter_output,
+#decrypter_input {
     font-family: 'IBM Plex Mono', Courier, monospace;
     font-size: 13px;
 }
@@ -1214,21 +1195,22 @@ textarea,
 
 /* =================== CUBE FACE BACK ==================== */
 
-.helmet {
-    width: 195px;
-    height: 200px;
+
+
+#aes {
+    height: 12em;
 }
 
 /* ---Cube headline ---*/
 .cube-headline {
-    font-size: 24px;
+    font-size: clamp(1.30rem, 5vw, 1.90rem)!important;
     font-family: 'IBM Bold', monospace;
     filter: drop-shadow(0 0 5px #39FF14);
 }
 
 /* =================== CUBE FACE BOTTOM ==================== */
 
-.logo{
+.logo {
     width: 350px;
     height: 350px;
 }
@@ -1243,9 +1225,6 @@ textarea,
     align-items: flex-start;
     text-align: left;
 }
-
-
-
 
 
 /* ==============================================================================================================================
@@ -1288,8 +1267,7 @@ textarea,
 
 
 .sidebar:hover {
-    filter:
-        drop-shadow(0 0 5px rgba(255, 0, 0, 0.35)) drop-shadow(0 0 20px rgba(255, 0, 0, 0.15));
+    filter: drop-shadow(0 0 5px rgba(255, 0, 0, 0.35)) drop-shadow(0 0 20px rgba(255, 0, 0, 0.15));
 }
 
 .sidebar .navigate {
@@ -1393,7 +1371,6 @@ textarea,
 #green {
     color: var(--neon);
 }
-
 
 
 /* ---------------- MOBILE ---------------- */

@@ -49,7 +49,7 @@ const initializeApplication = async () => {
     utilsModule.initCursor()
     updateIntroLine(1)
 
-        // Sound Control
+    // Sound Control
     const soundModule = await import('./Modules/soundControl.js')
     soundModule.initStealthMode()
     //separate try/catch so it doesn't crash the whole app
