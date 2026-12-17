@@ -479,7 +479,7 @@ main {
     top: 0;
     left: 0;
     width: 40px;
-    height: 3px;
+    height: 2px;
     background-color: #ff0000;
     box-shadow: 0 0 10px #ff0000;
     pointer-events: none;
@@ -501,7 +501,7 @@ main {
     content: "";
     position: absolute;
     width: 35px;
-    height: 3px;
+    height: 2px;
     background-color: #ff0000;
     box-shadow: 0 0 8px #ff0000;
     bottom: 40px;
@@ -1197,13 +1197,56 @@ textarea,
 
 
 
+
 #aes {
-    height: 12em;
+    width: 13em;
+    height: 13em;
+    position: relative;
+    animation: aes-projection .01s infinite steps(1);
 }
+
+@keyframes aes-projection {
+    0%, 90%, 100% {
+        transform: translate(0, 0) skew(0);
+        filter: none;
+    }
+
+    51% {
+        transform: translate(-2px, 0) skewX(-2deg);
+        filter: brightness(1.4);
+    }
+
+    52% {
+        transform: translate(1px, 1px) skewX(3deg);
+        filter: brightness(1.7) contrast(1.3);
+    }
+
+    53% {
+        transform: translate(-1px, 0);
+        filter: blur(1px);
+    }
+
+    94% {
+        transform: translate(0, 0);
+        filter: none;
+    }
+
+    97% {
+        transform: translateX(1px);
+    }
+
+    98% {
+        transform: translateX(-1px);
+    }
+}
+
+
+
+
 
 /* ---Cube headline ---*/
 .cube-headline {
-    font-size: clamp(1.30rem, 5vw, 1.90rem)!important;
+    font-size: clamp(1.30rem, 5vw, 1.90rem) !important;
     font-family: 'IBM Bold', monospace;
     filter: drop-shadow(0 0 5px #39FF14);
 }
@@ -1213,6 +1256,8 @@ textarea,
 .logo {
     width: 350px;
     height: 350px;
+    animation: hologram-flicker 3.2s infinite steps(1, end);
+    animation-delay: 2s;
 }
 
 /* ---------------------------------------------------------------- */

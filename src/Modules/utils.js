@@ -94,7 +94,7 @@ if (password && lab) {
 
       // Only trigger the alert the FIRST time they start typing
       if (!alertShown) {
-        showTerminalAlert('You can use Zyfr@Lab for deep password analysis!')
+        showTerminalAlert('You can use Password Lab for deep password analysis!')
         alertShown = true // Mark it as shown
       }
     } else {
@@ -114,7 +114,7 @@ if (password && lab) {
     } else {
       e.preventDefault() // Stop the browser from navigating/reloading on href="#"
       sfx.alert.play()
-      showTerminalAlert('Zyfr@Lab locked: Input is empty.')
+      showTerminalAlert('Password Lab locked: Input is empty.')
     }
   })
 }
@@ -189,7 +189,7 @@ export async function terminalPaste (selector) {
         }
       }
 
-      // --- CASE B: The user pasted Yautja Text ---
+      // --- CASE B: The user pasted text ---
       if (item.types.includes('text/plain')) {
         const blob = await item.getType('text/plain')
         const text = await blob.text()
